@@ -1,0 +1,12 @@
+{
+  "targets": [
+    {
+      "id": "ornek-urun",
+      "name": "Hepsiburada - iPhone 15 Fiyat",
+      "url": "https://www.hepsiburada.com/iphone-15-p-HBC00006PU7S9",
+      "selector": "[data-test-id='price-current']",
+      "intervalMinutes": 60,
+      "enabled": true
+    }
+  ]
+}

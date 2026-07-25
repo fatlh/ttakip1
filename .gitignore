@@ -1,0 +1,4 @@
+node_modules/
+data/subscriptions.json
+*.log
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "name": "page-pinger",
+  "version": "1.0.0",
+  "description": "Belirli bir sayfadaki seçili alanı periyodik olarak kontrol eder, değişiklik olursa push bildirim gönderir.",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "server": "node --env-file=.env scripts/server.mjs",
+    "start": "node --env-file=.env scripts/server.mjs",
+    "keys": "node scripts/keys.mjs"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cheerio": "^1.0.0",
+    "express": "^4.19.2",
+    "web-push": "^3.6.7"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
